@@ -1,0 +1,6 @@
+{
+  "name": "Comercia",
+  "description": "Aplicación comercial offline-first para gestión de productos, compras, tasas de cambio, precios, combos, inventario, clientes, pedidos, entregas, finanzas y rentabilidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
